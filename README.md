@@ -29,18 +29,22 @@ I build scalable SaaS platforms, backend APIs and web apps — mostly with **Lar
 
 ### Activity
 
+<!-- The snake appears after the first run of .github/workflows/snake.yml (Actions → Generate snake → Run workflow) -->
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kaharlykskyi&theme=dark&hide_border=true&background=0D1117" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=kaharlykskyi&theme=default&hide_border=true" />
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=kaharlykskyi&hide_border=true" />
 </picture>
 
-<!-- The snake appears after the first run of .github/workflows/snake.yml (Actions → Generate snake → Run workflow) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaharlykskyi/kaharlykskyi/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaharlykskyi/kaharlykskyi/output/github-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/kaharlykskyi/kaharlykskyi/output/github-snake.svg" />
 </picture>
+
+</div>
 
 ### Contact
 
