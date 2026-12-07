@@ -44,5 +44,5 @@ I build scalable SaaS platforms, backend APIs and web apps — mostly with **Lar
 
 ### Contact
 
-<a href="mailto:mishakagar@gmail.com"><img src="https://img.shields.io/badge/Email-mishakagar%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+📫 [mishakagar@gmail.com](mailto:mishakagar@gmail.com)
 <!-- Add more links, e.g.: [LinkedIn](https://www.linkedin.com/in/your-handle) -->
